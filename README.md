@@ -2533,6 +2533,9 @@ Not for visual generation, but related evaluations of other models like LLMs
 + [BackTranslation2.0 -- A Linguistically Motivated Metric to Assess Sign Language Production](https://arxiv.org/abs/2606.28673) (2026-06-27, ECCV 2026)
   ><i>Note: Introduces an agentic, linguistically grounded metric for grammatical correctness, phonological accuracy, motion fluency, and generation fidelity in sign language production.</i>
 
++ [RewardHarness: Self-Evolving Agentic Post-Training](https://arxiv.org/abs/2605.08703) (2026-05-09)
+  ><i>Note: Training-free self-evolving agentic reward framework that iteratively evolves a library of tools and skills from 100 preference demonstrations to evaluate instruction-guided image edits and guide FlowGRPO post-training.</i>
+
 + [Do Joint Audio-Video Generation Models Understand Physics?](https://arxiv.org/abs/2605.07061) (2026-05-08)
   [![Code](https://img.shields.io/github/stars/ZijunCui02/AV-Phys.svg?style=social&label=Official)](https://github.com/ZijunCui02/AV-Phys)
   [![Hugging Face Dataset](https://img.shields.io/badge/Hugging%20Face-Dataset-blue)](https://huggingface.co/datasets/ZijunCui/AV-Phys-Bench)
